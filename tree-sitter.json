@@ -1,0 +1,40 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "wpp",
+      "camelcase": "Wpp",
+      "title": "W++",
+      "scope": "source.wpp",
+      "file-types": [
+        "wpp"
+      ],
+      "injection-regex": "^wpp$",
+      "class-name": "TreeSitterWpp"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Grammar for W++, the chaos-powered, sloth-approved language built on the OOPSIE framework™",
+    "authors": [
+      {
+        "name": "Ofek Bickel",
+        "email": "ofek.bickel@gmail.com",
+        "url": "https://github.com/sinisterMage"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/sinisterMage/tree-sitter-wpp"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}

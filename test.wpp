@@ -1,0 +1,75 @@
+// Variable declarations
+let x = 42;
+const name = "W++";
+
+// Function declarations
+myFunc => {
+  return 5 + 3;
+}
+
+async fetchData => {
+  return "data";
+};
+
+// Entity declaration with inheritance and disown
+entity Dog {
+  bark => {
+    print("woof");
+  };
+}
+
+entity Corgi : Dog disown {
+  wag => {
+    return "wagging";
+  };
+}
+
+// Alters declaration
+alters Corgi : Dog {
+  bark => {
+    print("yip");
+  };
+}
+
+// Control flow
+if (x > 10) {
+  print("big");
+} else {
+  print("small");
+}
+
+while (x < 100) {
+  x = x + 10;
+}
+
+for (i = 0; i < 3; i = i + 1) {
+  print(i);
+}
+
+// Try/catch
+try {
+  risky();
+} catch (err) {
+  print(err);
+}
+
+// Throw
+throw "fail";
+
+// Import statement
+import "math";
+
+// Object literal and member access
+let obj = {
+  name: "Tree",
+  age: 5
+};
+
+print(obj.name);
+
+// New expression
+let dog = new Dog;
+
+// Me expression and ancestor call
+me.name;
+ancestor.bark();

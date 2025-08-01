@@ -1,0 +1,19 @@
+{
+  "name": "tree-sitter-wpp",
+  "version": "0.1.0",
+  "description": "Tree-sitter grammar for the W++ language",
+  "main": "grammar.js",
+  "keywords": [
+    "tree-sitter",
+    "w++",
+    "syntax"
+  ],
+  "author": "Ofek Bickel",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "tree-sitter-cli": "^0.25.8"
+  }
+}
